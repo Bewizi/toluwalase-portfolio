@@ -9,6 +9,10 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+html {
+    @apply scroll-smooth;
+}
+
 @theme {
     --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
     --font-mono: 'Red Hat Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -32,6 +36,7 @@
     --color-error: #ba1a1a;
     --color-on-error: #ffffff;
     --color-blue-slate: #636974;
+    --color-platinum: #F1F3F5;
 
     --text-display-lg: 56px;
     --text-display-lg--line-height: 62px;
