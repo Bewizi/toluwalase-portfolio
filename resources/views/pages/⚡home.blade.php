@@ -63,4 +63,7 @@ new class extends Component {
 
     <livewire:technology-strip />
     <livewire:pages::about />
+    <livewire:pages::featured-projects />
+    <livewire:pages::technical-expertise />
+    <livewire:pages::development-philosophy />
 </div>
