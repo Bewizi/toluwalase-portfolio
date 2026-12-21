@@ -66,4 +66,6 @@ new class extends Component {
     <livewire:pages::featured-projects />
     <livewire:pages::technical-expertise />
     <livewire:pages::development-philosophy />
+    <livewire:pages::experience-and-journey />
+    <livewire:pages::contact-section />
 </div>
