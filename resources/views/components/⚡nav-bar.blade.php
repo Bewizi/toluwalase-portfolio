@@ -19,7 +19,7 @@ new class extends Component {
         ">TOLUWALASE.</span>
         </a>
         {{--    links --}}
-        <nav>
+        <nav class="hidden lg:flex justify-center items-center gap-8">
             <ul class="flex justify-center items-center gap-8 font-medium font-sans text-label-md text-blue-slate">
                 <li><a href="" wire:navigate class="data-current:font-medium date-current:text-on-surface">Home</a>
                 </li>
@@ -35,7 +35,7 @@ new class extends Component {
         </nav>
         {{--    button --}}
 
-        <a href="" class="button-primary font-medium font-sans text-label-lg">
+        <a href="" class="button-primary font-medium font-sans text-label-lg hidden lg:flex">
             Let's Talk
         </a>
 

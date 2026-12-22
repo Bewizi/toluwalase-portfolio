@@ -33,7 +33,7 @@ new class extends Component {
             <h2 class="mt-4 text-headline-lg font-semibold tracking-tight lg:text-headline-lg lg:leading-[1.1]">
                 Experience &amp; Journey
             </h2>
-            <p class="mt-5 max-w-3xl text-body-lg text-blue-slate">
+            <p class="mt-5 max-w-3xl text-body-md font-normal text-blue-slate">
                 Structured space for professional roles, independent iOS projects, volunteering, and engineering
                 milestones.
             </p>
@@ -48,10 +48,10 @@ new class extends Component {
                     </p>
 
                     <div class="max-w-4xl">
-                        <h3 class="text-headline-sm font-semibold leading-7 text-on-surface">
+                        <h3 class="text-body-lg font-semibold leading-7 text-on-surface">
                             {{ $item['title'] }}
                         </h3>
-                        <p class="mt-4 max-w-3xl text-body-lg text-blue-slate">
+                        <p class="mt-4 lg:max-w-3xl text-body-sm text-blue-slate">
                             {{ $item['description'] }}
                         </p>
                     </div>

@@ -18,10 +18,10 @@ new class extends Component {
         <div class="flex flex-col gap-12">
             <div>
                 <span class="metadata-label text-primary">GET IN TOUCH</span>
-                <h2 class="mt-5 text-display-lg font-semibold leading-[1.1] tracking-[-1.5px]">
+                <h2 class="mt-5 text-headline-md lg:text-headline-lg font-semibold leading-[1.1] tracking-[-1.5px]">
                     Have a project in mind? Let’s build something meaningful.
                 </h2>
-                <p class="mt-6  text-body-lg text-blue-slate">
+                <p class="mt-6  text-body-md font-normal text-blue-slate">
                     I'm always interested in connecting with people building useful products and exploring exciting
                     opportunities.
                 </p>

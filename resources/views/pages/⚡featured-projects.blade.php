@@ -22,7 +22,7 @@ new class extends Component {
                 </h2>
             </div>
 
-            <p class="max-w-5/12 text-body-lg text-blue-slate">
+            <p class="lg:max-w-5/12 text-body-md text-blue-slate font-normal">
                 A focused selection of native iOS applications,
                 cross-platform exploration, and active product engineering.
             </p>
@@ -50,7 +50,7 @@ new class extends Component {
                         Livio
                     </h3>
 
-                    <p class="mt-6 text-body-lg text-blue-slate">
+                    <p class="mt-6 text-body-md text-blue-slate font-normal">
                         A real estate property management application designed
                         to help landlords manage properties and occupants through
                         a modern mobile experience.
@@ -63,7 +63,7 @@ new class extends Component {
                 </div>
 
                 <div class="flex items-center justify-between border-t border-border pt-6">
-                    <a href="#" class="font-medium text-primary hover:underline">
+                    <a href="{{ route('projects.show', 'livio') }}" class="font-medium text-primary hover:underline">
                         View Case Study →
                     </a>
 
@@ -95,7 +95,7 @@ new class extends Component {
                             Clot
                         </h3>
 
-                        <p class="mt-6 text-body-lg text-blue-slate">
+                        <p class="mt-6 text-body-md text-blue-slate font-normal">
                             A fashion e-commerce mobile application focused on
                             product discovery and an intuitive shopping experience.
                         </p>
@@ -107,7 +107,7 @@ new class extends Component {
                     </div>
 
                     <div class="border-t border-border pt-6">
-                        <a href="#" class="font-medium text-primary hover:underline">
+                        <a href="{{ route('projects.show', 'clot') }}" class="font-medium text-primary hover:underline">
                             View Case Study →
                         </a>
                     </div>
@@ -132,7 +132,7 @@ new class extends Component {
                             Cinemax
                         </h3>
 
-                        <p class="mt-6 text-body-lg text-blue-slate">
+                        <p class="mt-6 text-body-md text-blue-slate font-normal">
                             A movie discovery application designed to help users
                             explore movies and entertainment content.
                         </p>
@@ -143,7 +143,8 @@ new class extends Component {
                     </div>
 
                     <div class="border-t border-border pt-6">
-                        <a href="#" class="font-medium text-primary hover:underline">
+                        <a href="{{ route('projects.show', 'cinemax') }}"
+                            class="font-medium text-primary hover:underline">
                             View Case Study →
                         </a>
                     </div>
@@ -157,18 +158,19 @@ new class extends Component {
             <div class="flex flex-col justify-between gap-10 p-8 lg:p-12">
                 <div>
                     <div class="flex items-center justify-between gap-4">
-                        <span class="metadata-label">
+                        <span class="metadata-label text-label-sm font-medium">
                             COMMUNITY PLATFORM
                         </span>
 
-                        <span class="technology-badge text-on-primary-tint bg-primary-tint">In Development</span>
+                        <span class="technology-badge text-on-primary-tint bg-primary-tint text-label-sm font-medium">In
+                            Development</span>
                     </div>
 
                     <h3 class="mt-8 text-headline-md font-semibold">
                         GrowthKonnect
                     </h3>
 
-                    <p class="mt-6 text-body-lg text-blue-slate">
+                    <p class="mt-6 text-body-md text-blue-slate font-normal">
                         A youth-focused community platform designed to
                         improve communication, engagement and
                         connections within a church community. Currently in
@@ -182,7 +184,8 @@ new class extends Component {
                 </div>
 
                 <div class="flex items-center justify-between border-t border-border pt-6">
-                    <a href="#" class="font-medium text-primary hover:underline">
+                    <a href="{{ route('projects.show', 'growthkonnect') }}"
+                        class="font-medium text-primary hover:underline">
                         View Case Study →
                     </a>
 
