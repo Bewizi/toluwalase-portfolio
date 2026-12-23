@@ -67,7 +67,8 @@ new class extends Component {
                         View Case Study →
                     </a>
 
-                    <a href="#" class="text-blue-slate hover:text-primary">
+                    <a href="https://github.com/Bewizi/Livio.git" target="blank"
+                        class="text-blue-slate hover:text-primary">
                         GitHub ↗
                     </a>
                 </div>

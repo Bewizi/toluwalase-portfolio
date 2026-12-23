@@ -15,14 +15,17 @@
             </nav>
 
             <nav aria-label="Social links" class="flex gap-8 text-body-lg text-blue-slate">
-                <a href="#" class="transition-colors hover:text-primary">GitHub</a>
-                <a href="#" class="transition-colors hover:text-primary">LinkedIn</a>
-                <a href="#" class="transition-colors hover:text-primary">X</a>
+                <a href="https://github.com/Bewizi" target="blank"
+                    class="transition-colors hover:text-primary">GitHub</a>
+                <a href="https://www.linkedin.com/in/toluwalase-bewaji-ba73ab198/" target="blank"
+                    class="transition-colors hover:text-primary">LinkedIn</a>
+                <a href="https://x.com/__onlychild" target="blank" class="transition-colors hover:text-primary">X</a>
             </nav>
         </div>
 
         <div class="mt-10 border-t border-border pt-8 lg:mt-12 lg:flex lg:items-center lg:justify-between">
-            <p class="text-body-lg text-blue-slate">© {{ date('Y') }} Toluwalase Samuel Bewaji. All rights reserved.</p>
+            <p class="text-body-lg text-blue-slate">© {{ date('Y') }} Toluwalase Samuel Bewaji. All rights reserved.
+            </p>
             <p class="mt-4 font-medium text-on-surface lg:mt-0">Designed with intention. Built with purpose.</p>
         </div>
     </div>

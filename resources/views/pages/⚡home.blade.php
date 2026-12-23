@@ -36,10 +36,13 @@ new class extends Component {
                 with Laravel to build backend systems and APIs that power digital products.</p>
 
             <div class="flex flex-col lg:flex-row items-center gap-4">
-                <a href="" class="button-primary font-medium font-sans text-label-lg w-full lg:w-fit">
+                <a href="#" class="button-primary font-medium font-sans text-label-lg w-full lg:w-fit">
                     Explore My Work
+                    <span>
+                        <x-bi-arrow-right-short class="w-6 h-6" />
+                    </span>
                 </a>
-                <a href="" class="button-secondary font-medium font-sans text-label-lg w-full lg:w-fit">
+                <a href="#" class="button-secondary font-medium font-sans text-label-lg w-full lg:w-fit">
                     Get In Touch
                 </a>
             </div>

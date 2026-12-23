@@ -21,6 +21,7 @@ new class extends Component {
             'problem' => 'Landlords managing multiple units often rely on fragmented spreadsheets and messaging threads, making it difficult to check occupancy status and tenant records on the go.',
             'objectives' => 'Deliver an intuitive, single-handed mobile workflow for inspecting property portfolios, tracking occupant details, and maintaining clear visual hierarchy across screens.',
             'features' => ['Portfolio Overview', 'Occupant Directory', 'Property Detail Views'],
+            'github' => 'https://github.com/Bewizi/Livio.git',
         ],
         'clot' => [
             'title' => 'Clot — Fashion E-commerce',
@@ -35,6 +36,7 @@ new class extends Component {
             'problem' => 'Fashion shoppers need a fast way to browse products, compare details, and move from discovery to purchase without unnecessary friction.',
             'objectives' => 'Create a polished shopping flow with clear product hierarchy, responsive filtering, and reusable SwiftUI components.',
             'features' => ['Product Discovery', 'Shopping Flow', 'Order Summary'],
+            'github' => 'https://github.com/Bewizi/Clot-IOS.git',
         ],
         'cinemax' => [
             'title' => 'Cinemax — Movie Discovery',
@@ -49,6 +51,7 @@ new class extends Component {
             'problem' => 'Movie discovery can become overwhelming when users have to move between multiple services to find useful information.',
             'objectives' => 'Make browsing enjoyable through a clear content hierarchy, responsive layouts, and fast access to movie details.',
             'features' => ['Movie Discovery', 'Film Details', 'Search & Browse'],
+            'github' => 'https://github.com/Bewizi/cinemax.git',
         ],
         'growthkonnect' => [
             'title' => 'GrowthKonnect — Community Platform',
@@ -63,6 +66,7 @@ new class extends Component {
             'problem' => 'Community information is often scattered across channels, making it difficult for members to stay connected to events and conversations.',
             'objectives' => 'Create a dependable foundation for community updates, engagement, and future feature growth.',
             'features' => ['Community Feed', 'Events & Updates', 'Member Connections'],
+            'github' => 'https://github.com/Bewizi/KOINO.git',
         ],
     ];
 
@@ -85,11 +89,14 @@ new class extends Component {
             <div class="mt-16 flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
                 <div class="max-w-4xl">
                     <span class="metadata-label text-primary">Case Study · {{ $selectedProject['category'] }}</span>
-                    <h1 class="mt-8 text-display-lg font-semibold">{{ $selectedProject['title'] }}</h1>
-                    <p class="mt-6 text-body-lg text-blue-slate">{{ $selectedProject['description'] }}</p>
+                    <h1 class="mt-8 text-headline-md lg:text-display-lg font-semibold">{{ $selectedProject['title'] }}
+                    </h1>
+                    <p class="mt-6 text-body-md lg:text-body-lg text-blue-slate">{{ $selectedProject['description'] }}
+                    </p>
                 </div>
 
-                <a href="#" class="button-secondary shrink-0">GitHub Repository ↗</a>
+                <a href="{{ $selectedProject['github'] }}" target="blank" class="button-secondary shrink-0">GitHub
+                    Repository ↗</a>
             </div>
         </section>
 
@@ -119,11 +126,12 @@ new class extends Component {
             <div class="page-container grid gap-12 lg:grid-cols-3">
                 <div>
                     <span class="metadata-label text-primary">01 · Context</span>
-                    <h2 class="mt-4 text-headline-lg font-semibold">Overview &amp; Problem Statement</h2>
+                    <h2 class="mt-4 text-headline-md lg:text-headline-lg font-semibold">Overview &amp; Problem Statement
+                    </h2>
                 </div>
                 <div class="lg:col-span-2">
                     <h3 class="text-headline-sm font-semibold">Project Overview</h3>
-                    <p class="mt-4 text-body-lg text-blue-slate">{{ $selectedProject['overview'] }}</p>
+                    <p class="mt-4 text-body-md lg:text-body-lg text-blue-slate">{{ $selectedProject['overview'] }}</p>
                     <div class="mt-10 grid gap-6 md:grid-cols-2">
                         @foreach (['Problem Statement' => $selectedProject['problem'], 'Project Objectives' => $selectedProject['objectives']] as $heading => $text)
                             <article class="rounded-md border border-border bg-surface-card p-8">
@@ -140,7 +148,8 @@ new class extends Component {
             <div class="page-container grid gap-12 lg:grid-cols-3">
                 <div>
                     <span class="metadata-label text-primary">02 · Product &amp; Stack</span>
-                    <h2 class="mt-4 text-headline-lg font-semibold">Design Approach &amp; Key Features</h2>
+                    <h2 class="mt-4 text-headline-md lg:text-headline-lg font-semibold">Design Approach &amp; Key
+                        Features</h2>
                 </div>
                 <div class="lg:col-span-2">
                     <h3 class="text-headline-sm font-semibold">Technology Stack</h3>
@@ -169,7 +178,8 @@ new class extends Component {
             <div class="grid gap-12 lg:grid-cols-3">
                 <div>
                     <span class="metadata-label text-primary">03 · Engineering</span>
-                    <h2 class="mt-4 text-headline-lg font-semibold">Architecture &amp; Implementation</h2>
+                    <h2 class="mt-4 text-headline-md lg:text-headline-lg font-semibold">Architecture &amp;
+                        Implementation</h2>
                 </div>
                 <div class="lg:col-span-2">
                     <article class="rounded-md border border-border bg-surface-card p-8 lg:p-12">
