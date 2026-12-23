@@ -16,9 +16,9 @@
 
             <nav aria-label="Social links" class="flex gap-8 text-body-lg text-blue-slate">
                 <a href="https://github.com/Bewizi" target="blank"
-                    class="transition-colors hover:text-primary">GitHub</a>
+                   class="transition-colors hover:text-primary">GitHub</a>
                 <a href="https://www.linkedin.com/in/toluwalase-bewaji-ba73ab198/" target="blank"
-                    class="transition-colors hover:text-primary">LinkedIn</a>
+                   class="transition-colors hover:text-primary">LinkedIn</a>
                 <a href="https://x.com/__onlychild" target="blank" class="transition-colors hover:text-primary">X</a>
             </nav>
         </div>
