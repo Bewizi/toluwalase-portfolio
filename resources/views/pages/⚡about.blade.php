@@ -7,7 +7,7 @@ new class extends Component {
 };
 ?>
 
-<div class="max-w-7xl mx-auto px-6 py-12 flex flex-col lg:flex-row justify-between items-center gap-6">
+<div id="about" class="max-w-7xl mx-auto px-6 py-12 flex flex-col lg:flex-row justify-between items-center gap-6">
     <div>
         <span class="text-primary font-mono font-medium text-label-sm pb-1">ABOUT</span>
         <h2 class="text-headline-lg font-semibold text-on-surface">A little about me.</h2>

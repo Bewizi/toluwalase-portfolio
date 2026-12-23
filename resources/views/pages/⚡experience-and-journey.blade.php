@@ -26,7 +26,7 @@ new class extends Component {
 };
 ?>
 
-<section class="lg:py-24">
+<section id="experience" class="lg:py-24">
     <div class="page-container">
         <div class="max-w-4xl">
             <span class="metadata-label text-primary">TIMELINE</span>

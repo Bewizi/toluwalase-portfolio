@@ -19,23 +19,26 @@ new class extends Component {
         ">TOLUWALASE.</span>
         </a>
         {{--    links --}}
-        <nav class="hidden lg:flex justify-center items-center gap-8">
+        <nav x-data="{ active: window.location.hash.slice(1) || 'home' }" class="hidden lg:flex justify-center items-center gap-8">
             <ul class="flex justify-center items-center gap-8 font-medium font-sans text-label-md text-blue-slate">
-                <li><a href="" wire:navigate class="data-current:font-medium date-current:text-on-surface">Home</a>
+                <li><a href="/" @click="active = 'home'"
+                        :class="active === 'home' ? 'text-on-surface font-medium' : ''">Home</a>
                 </li>
-                <li><a href="" wire:navigate
-                        class="data-current:font-medium date-current:text-on-surface">About</a></li>
-                <li><a href="" wire:navigate
-                        class="data-current:font-medium date-current:text-on-surface">Projects</a></li>
-                <li><a href="" wire:navigate
-                        class="data-current:font-medium date-current:text-on-surface">Expertise</a></li>
-                <li><a href="" wire:navigate
-                        class="data-current:font-medium date-current:text-on-surface">Contact</a></li>
+                <li><a href="#about" @click="active = 'about'"
+                        :class="active === 'about' ? 'text-on-surface font-medium' : ''">About</a>
+                </li>
+                <li><a href="#projects" @click="active = 'projects'"
+                        :class="active === 'projects' ? 'text-on-surface font-medium' : ''">Projects</a></li>
+                <li><a href="#expertise" @click="active = 'expertise'"
+                        :class="active === 'expertise' ? 'text-on-surface font-medium' : ''">Expertise</a>
+                </li>
+                <li><a href="#contact" @click="active = 'contact'"
+                        :class="active === 'contact' ? 'text-on-surface font-medium' : ''">Contact</a></li>
             </ul>
         </nav>
         {{--    button --}}
 
-        <a href="" class="button-primary font-medium font-sans text-label-lg hidden lg:flex">
+        <a href="#contact" class="button-primary font-medium font-sans text-label-lg hidden lg:flex">
             Let's Talk
         </a>
 

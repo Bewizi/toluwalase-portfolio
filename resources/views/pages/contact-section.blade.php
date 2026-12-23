@@ -13,7 +13,7 @@ new class extends Component {
 };
 ?>
 
-<section class="bg-surface-secondary py-20 lg:py-24">
+<section id="contact" class="bg-surface-secondary py-20 lg:py-24">
     <div class="page-container grid gap-12 lg:grid-cols-2 lg:items-start lg:gap-16">
         <div class="flex flex-col gap-12">
             <div>

@@ -7,7 +7,7 @@ new class extends Component {
 };
 ?>
 
-<div class="page-container py-20">
+<div id="expertise" class="page-container py-20">
     {{-- Section heading --}}
     <div class="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
         <div>

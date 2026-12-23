@@ -7,7 +7,7 @@ new class extends Component {
 };
 ?>
 
-<div class="bg-surface-secondary py-20">
+<div id="expertise" class="bg-surface-secondary py-20">
     <div class="page-container">
         <div>
             <span class="metadata-label text-primary">
