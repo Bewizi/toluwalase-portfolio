@@ -57,7 +57,7 @@ new class extends Component {
             'title' => 'GrowthKonnect — Community Platform',
             'category' => 'Community Platform',
             'description' => 'A youth-focused community platform designed to improve communication, engagement, and connections within a church community.',
-            'image' => 'images/livio.png',
+            'image' => 'images/GK HomeView.png',
             'role' => 'iOS Developer',
             'stack' => 'Swift & SwiftUI',
             'architecture' => 'MVVM',
@@ -112,10 +112,10 @@ new class extends Component {
         </section>
 
         <section class="page-container pb-20">
-            <div class="image-container flex aspect-[16/8] items-center justify-center bg-surface-secondary p-8">
+            <div class="image-container flex aspect-16/8 items-center justify-center bg-surface-secondary p-8">
                 @if (file_exists(public_path($selectedProject['image'])))
                     <img src="{{ asset($selectedProject['image']) }}" alt="{{ $selectedProject['title'] }}"
-                        class="max-h-full w-full object-contain">
+                         class="max-h-full w-full object-contain">
                 @else
                     <span class="metadata-label text-text-muted">Project image coming soon</span>
                 @endif

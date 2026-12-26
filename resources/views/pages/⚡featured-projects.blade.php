@@ -35,7 +35,7 @@ new class extends Component {
             <div class="bg-surface-secondary p-6">
                 <div class="image-container">
                     <img src="{{ asset('images/livio.png') }}" alt="Livio property management application"
-                        class="aspect-video w-full object-cover">
+                         class="aspect-video w-full object-cover">
                 </div>
             </div>
 
@@ -68,7 +68,7 @@ new class extends Component {
                     </a>
 
                     <a href="https://github.com/Bewizi/Livio.git" target="blank"
-                        class="text-blue-slate hover:text-primary">
+                       class="text-blue-slate hover:text-primary">
                         GitHub ↗
                     </a>
                 </div>
@@ -82,7 +82,7 @@ new class extends Component {
                 <div class="bg-surface-secondary p-6">
                     <div class="image-container">
                         <img src="{{ asset('images/closet.png') }}" alt="Closet fashion shopping application"
-                            class="aspect-video w-full object-cover">
+                             class="aspect-video w-full object-cover">
                     </div>
                 </div>
 
@@ -119,7 +119,7 @@ new class extends Component {
                 <div class="bg-surface-secondary p-6">
                     <div class="image-container">
                         <img src="{{ asset('images/cinemax.png') }}" alt="Cinemax movie discovery application"
-                            class="aspect-video w-full object-cover">
+                             class="aspect-video w-full object-cover">
                     </div>
                 </div>
 
@@ -145,7 +145,7 @@ new class extends Component {
 
                     <div class="border-t border-border pt-6">
                         <a href="{{ route('projects.show', 'cinemax') }}"
-                            class="font-medium text-primary hover:underline">
+                           class="font-medium text-primary hover:underline">
                             View Case Study →
                         </a>
                     </div>
@@ -186,7 +186,7 @@ new class extends Component {
 
                 <div class="flex items-center justify-between border-t border-border pt-6">
                     <a href="{{ route('projects.show', 'growthkonnect') }}"
-                        class="font-medium text-primary hover:underline">
+                       class="font-medium text-primary hover:underline">
                         View Case Study →
                     </a>
 
@@ -199,8 +199,8 @@ new class extends Component {
             {{-- Project image --}}
             <div class="bg-surface-secondary p-6">
                 <div class="image-container">
-                    <img src="{{ asset('images/livio.png') }}" alt="Livio property management application"
-                        class="aspect-video w-full object-cover">
+                    <img src="{{ asset('images/GK HomeView.png') }}" alt="Livio property management application"
+                         class="aspect-video w-full  object-cover">
                 </div>
             </div>
 
